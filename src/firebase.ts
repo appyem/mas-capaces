@@ -3,12 +3,12 @@ import { getAuth } from 'firebase/auth';
 import { getFirestore } from 'firebase/firestore';
 
 const firebaseConfig = {
-  apiKey: "AIzaSyDvpEs7_nefqRDQtCjEZJW-L1cCU38-uhw",
-  authDomain: "emisora-demo.firebaseapp.com",
-  projectId: "emisora-demo",
-  storageBucket: "emisora-demo.firebasestorage.app",
-  messagingSenderId: "198068510224",
-  appId: "1:198068510224:web:811ec24feffefc5caf7495"
+  apiKey: "AIzaSyAspxoYtVrQAPyT-GrqrJR0cYfMxU87qQ8",
+  authDomain: "los-mas-capaces.firebaseapp.com",
+  projectId: "los-mas-capaces",
+  storageBucket: "los-mas-capaces.firebasestorage.app",
+  messagingSenderId: "723018021923",
+  appId: "1:723018021923:web:e0e06cf8ddddd8ac784596"
 };
 
 const app = initializeApp(firebaseConfig);
