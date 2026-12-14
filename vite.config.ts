@@ -9,9 +9,9 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['favicon.ico', 'apple-touch-icon.png', 'mask-icon.svg'],
       manifest: {
-        name: 'Appy Empresa Radio',
-        short_name: 'Appy Radio',
-        description: 'Tu música, siempre contigo',
+        name: 'Los Mas Capaces',
+        short_name: 'MasCapaces',
+        description: 'El talento se escucha en vivo',
         theme_color: '#121212',
         background_color: '#121212',
         display: 'standalone',
