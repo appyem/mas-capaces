@@ -318,6 +318,25 @@ export default function HomePage() {
         </div>
       </section>
 
+      <section className="director-section">
+        <div className="director-container">
+          <div className="director-image-wrapper">
+            <img src="/director.jpg" alt={config.directorName} className="director-image" />
+            <div className="director-accent"></div>
+          </div>
+          <div className="director-content">
+            <span className="director-kicker">DIRECTOR GENERAL</span>
+            <h2 className="director-name">{config.directorName}</h2>
+            <p className="director-role">{config.directorRole}</p>
+            <div className="director-quote-wrapper">
+              <span className="quote-mark">"</span>
+              <p className="director-quote">{config.directorQuote}</p>
+              <span className="quote-mark">"</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <footer className="site-footer">
         <div className="footer-container">
           <div className="footer-brand">

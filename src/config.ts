@@ -5,4 +5,7 @@ export const config = {
   whatsappNumber: "573137871550",
   whatsappMessage: "Hola, quiero comunicarme con la emisora Los Mas Capaces para mas informacion.",
   logoUrl: "/logo.png",
+  directorName: "Jairo",
+  directorRole: "Director General",
+  directorQuote: "Liderando la voz de los más capaces desde el corazón de nuestra comunidad",
 };
