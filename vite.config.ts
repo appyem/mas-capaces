@@ -12,8 +12,8 @@ export default defineConfig({
         name: 'Los Mas Capaces',
         short_name: 'MasCapaces',
         description: 'El talento se escucha en vivo',
-        theme_color: '#121212',
-        background_color: '#121212',
+        theme_color: '#0B1B2E',
+        background_color: '#0B1B2E',
         display: 'standalone',
         icons: [
           {
